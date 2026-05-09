@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Depilesa | Estética, reservas y panel privado</title>
+    <meta
+      name="description"
+      content="Prototipo funcional de Depilesa con registro, reservas, mensajes, cancelaciones y panel privado simulado para trabajadoras."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio de Depilesa">
+        <span class="brand-mark">D</span>
+        <span class="brand-copy">
+          <strong>Depilesa</strong>
+          <small>Estética integral</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#registro">Registro</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#trabajadoras">Trabajadoras</a>
+        <a href="#reservaciones">Reservas</a>
+        <a href="#mensajes">Mensajes</a>
+        <a href="#panel">Panel</a>
+        <a href="#ubicacion">Ubicación</a>
+      </nav>
+
+      <a class="button button-small" href="#reservaciones">Reservar</a>
+    </header>
+
+    <main>
+      <section id="inicio" class="promo-section section-band">
+        <div class="section-shell promo-layout">
+          <div class="promo-copy">
+            <p class="eyebrow">Promociones actuales</p>
+            <h1>Depilesa</h1>
+            <p class="lead">
+              Uñas cuidadas, depilación profesional y turnos organizados en un
+              espacio cálido, moderno y fácil de usar.
+            </p>
+            <div class="hero-actions">
+              <a class="button" href="#registro">Registrarme</a>
+              <a class="button button-ghost" href="#reservaciones">Ver horarios</a>
+            </div>
+          </div>
+
+          <div class="studio-panel" aria-label="Ambiente de estética Depilesa">
+            <img
+              src="assets/studio.svg"
+              alt="Mesa de estética con esmaltes, flores y elementos de cuidado personal"
+            />
+          </div>
+
+          <div id="promoGrid" class="promo-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section id="registro" class="section-band registration-section">
+        <div class="section-shell split-layout">
+          <div>
+            <p class="eyebrow">Registro de cliente</p>
+            <h2>Datos para reservar y escribir</h2>
+            <p>
+              En esta versión los datos se guardan solo mientras la página está
+              abierta. Sirven para probar reservas, mensajes y cancelaciones.
+            </p>
+            <div id="clientSummary" class="client-summary" aria-live="polite">
+              Todavía no hay un cliente registrado.
+            </div>
+          </div>
+
+          <form id="clientForm" class="form-panel" autocomplete="on">
+            <label>
+              Nombre completo
+              <input
+                id="clientName"
+                name="name"
+                type="text"
+                placeholder="Ej: Martina Pérez"
+                required
+                minlength="3"
+              />
+            </label>
+            <label>
+              Correo electrónico
+              <input
+                id="clientEmail"
+                name="email"
+                type="text"
+                inputmode="email"
+                pattern="^[^\s@]+@[^\s@]+\.[^\s@]+$"
+                placeholder="nombre@correo.com"
+                required
+              />
+            </label>
+            <label>
+              Número de celular
+              <input
+                id="clientPhone"
+                name="phone"
+                type="tel"
+                placeholder="Ej: 099 123 456"
+                required
+                minlength="7"
+              />
+            </label>
+            <button class="button" type="submit">Guardar registro</button>
+            <p id="clientMessage" class="form-message" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section id="servicios" class="section-band services-section">
+        <div class="section-shell">
+          <div class="section-heading">
+            <p class="eyebrow">Servicios</p>
+            <h2>Todo separado por trabajadora</h2>
+            <p>
+              Cada servicio tiene duración y precio de ejemplo. Las trabajadoras
+              pueden editarlos desde su panel privado simulado.
+            </p>
+          </div>
+          <div id="serviceGrid" class="service-grid"></div>
+        </div>
+      </section>
+
+      <section id="trabajadoras" class="section-band workers-section">
+        <div class="section-shell">
+          <div class="section-heading">
+            <p class="eyebrow">Trabajadoras</p>
+            <h2>Elegí con quién atenderte</h2>
+          </div>
+
+          <div id="workerCards" class="worker-grid"></div>
+          <article id="workerDetail" class="worker-detail" aria-live="polite"></article>
+        </div>
+      </section>
+
+      <section id="reservaciones" class="section-band booking-section">
+        <div class="section-shell split-layout booking-layout">
+          <div>
+            <p class="eyebrow">Reservaciones</p>
+            <h2>Reservá solo horarios cargados y disponibles</h2>
+            <p>
+              Los horarios son creados manualmente por cada trabajadora. Al
+              reservar, el horario queda ocupado y no se puede repetir.
+            </p>
+          </div>
+
+          <form id="bookingForm" class="form-panel booking-form">
+            <div id="bookingClientStatus" class="booking-client-status">
+              Registrá tus datos para activar la reserva.
+            </div>
+
+            <label>
+              Trabajadora
+              <select id="bookingWorker" name="worker" required></select>
+            </label>
+
+            <label>
+              Servicio
+              <select id="bookingService" name="service" required></select>
+            </label>
+
+            <label>
+              Fecha
+              <select id="bookingDate" name="date" required></select>
+            </label>
+
+            <fieldset class="time-fieldset">
+              <legend>Horario disponible</legend>
+              <div id="timeSlots" class="time-grid" role="radiogroup"></div>
+            </fieldset>
+
+            <label>
+              Mensaje opcional
+              <textarea
+                id="bookingNote"
+                rows="4"
+                placeholder="Ej: Tengo una duda sobre el servicio o prefiero un color específico."
+              ></textarea>
+            </label>
+
+            <button id="confirmBooking" class="button" type="submit">
+              Confirmar reserva
+            </button>
+            <p id="bookingMessage" class="form-message" aria-live="polite"></p>
+          </form>
+
+          <aside class="reservation-panel" aria-live="polite">
+            <h3>Reservas de prueba</h3>
+            <div id="reservationResult" class="reservation-result">
+              Aún no se confirmó ninguna reserva.
+            </div>
+            <div id="reservationList" class="reservation-list"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="mensajes" class="section-band message-section">
+        <div class="section-shell split-layout">
+          <div>
+            <p class="eyebrow">Mensajes</p>
+            <h2>Consultas y cancelaciones</h2>
+            <p>
+              Los clientes pueden escribirle a una trabajadora. El sistema
+              responde automáticamente y deja el mensaje pendiente en el panel.
+            </p>
+          </div>
+
+          <form id="messageForm" class="form-panel">
+            <label>
+              Trabajadora
+              <select id="messageWorker" required></select>
+            </label>
+            <label>
+              Asunto
+              <input id="messageSubject" type="text" placeholder="Ej: Consulta por horario" required />
+            </label>
+            <label>
+              Mensaje
+              <textarea
+                id="messageText"
+                rows="5"
+                placeholder="Escribí tu consulta para la trabajadora elegida."
+                required
+              ></textarea>
+            </label>
+            <button class="button" type="submit">Enviar mensaje</button>
+            <p id="messageFeedback" class="form-message" aria-live="polite"></p>
+          </form>
+
+          <aside class="reservation-panel client-message-panel">
+            <h3>Mensajes enviados</h3>
+            <div id="clientMessageList" class="reservation-list"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="panel" class="section-band admin-section">
+        <div class="section-shell">
+          <div class="section-heading">
+            <p class="eyebrow">Panel privado</p>
+            <h2>Administración para trabajadoras</h2>
+            <p>
+              Login simulado para pruebas. Cada trabajadora solo edita sus
+              perfiles, horarios, reservas y mensajes.
+            </p>
+          </div>
+
+          <div id="loginPanel" class="split-layout">
+            <form id="workerLoginForm" class="form-panel">
+              <label>
+                Usuario
+                <input id="workerUser" type="text" placeholder="noel o claudia" required />
+              </label>
+              <label>
+                Contraseña
+                <input id="workerPassword" type="password" placeholder="Contraseña" required />
+              </label>
+              <button class="button" type="submit">Ingresar al panel</button>
+              <p id="loginMessage" class="form-message" aria-live="polite"></p>
+            </form>
+
+            <div class="admin-help">
+              <h3>Usuarios de prueba</h3>
+              <p><strong>Noel:</strong> usuario <code>noel</code>, contraseña <code>noel123</code></p>
+              <p><strong>Claudia:</strong> usuario <code>claudia</code>, contraseña <code>claudia123</code></p>
+            </div>
+          </div>
+
+          <div id="workerDashboard" class="admin-dashboard" hidden></div>
+        </div>
+      </section>
+
+      <section id="ubicacion" class="section-band location-section">
+        <div class="section-shell location-layout">
+          <div>
+            <p class="eyebrow">Ubicación</p>
+            <h2>Encontranos en Montevideo</h2>
+            <p>
+              Dirección de ejemplo: Av. 18 de Julio 1234, Montevideo. Cambiá
+              este dato cuando tengas la dirección definitiva.
+            </p>
+            <a
+              class="button button-ghost"
+              href="https://www.google.com/maps/search/?api=1&query=Av.%2018%20de%20Julio%201234%20Montevideo"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Abrir en Google Maps
+            </a>
+          </div>
+
+          <div class="map-preview" aria-label="Vista previa de ubicación">
+            <span class="map-pin"></span>
+            <strong>Depilesa</strong>
+            <small>Av. 18 de Julio 1234</small>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Depilesa · Prototipo funcional con datos simulados</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

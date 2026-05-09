@@ -1,0 +1,21 @@
+<svg width="420" height="420" viewBox="0 0 420 420" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Noel</title>
+  <desc id="desc">Ilustración representativa de una especialista en uñas.</desc>
+  <rect width="420" height="420" rx="8" fill="#FFF7F2"/>
+  <circle cx="318" cy="88" r="74" fill="#F3D5DC"/>
+  <circle cx="112" cy="318" r="94" fill="#D8EEE7"/>
+  <path d="M126 350C146 290 184 258 236 258C289 258 326 292 343 350H126Z" fill="#5A2947"/>
+  <circle cx="234" cy="164" r="72" fill="#8F563F"/>
+  <path d="M151 176C154 102 188 63 238 63C292 63 322 105 319 178C293 151 244 139 151 176Z" fill="#3B2631"/>
+  <circle cx="212" cy="157" r="8" fill="#2F252B"/>
+  <circle cx="263" cy="157" r="8" fill="#2F252B"/>
+  <path d="M221 194C232 203 247 203 258 194" stroke="#2F252B" stroke-width="7" stroke-linecap="round"/>
+  <path d="M147 285C168 250 199 233 240 233C280 233 312 250 332 285C292 318 192 319 147 285Z" fill="#D75F82"/>
+  <path d="M84 267C103 238 136 228 169 244L255 286C266 292 270 306 264 317C257 329 243 334 231 328L142 286C128 279 111 284 103 298L84 267Z" fill="#F1C6B7"/>
+  <path d="M78 252L95 225L147 257L130 286L78 252Z" fill="#FFFFFF"/>
+  <path d="M75 225C92 212 111 217 123 235L112 253C95 247 82 238 75 225Z" fill="#D75F82"/>
+  <rect x="52" y="207" width="30" height="72" rx="15" transform="rotate(-59 52 207)" fill="#F3D5DC"/>
+  <circle cx="317" cy="284" r="34" fill="#BD8F3F"/>
+  <path d="M302 284H332" stroke="#FFF" stroke-width="8" stroke-linecap="round"/>
+  <path d="M317 269V299" stroke="#FFF" stroke-width="8" stroke-linecap="round"/>
+</svg>

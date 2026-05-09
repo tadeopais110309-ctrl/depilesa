@@ -1,0 +1,26 @@
+<svg width="900" height="620" viewBox="0 0 900 620" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Ambiente de estética</title>
+  <desc id="desc">Mesa con esmaltes, flores y elementos de estética.</desc>
+  <rect width="900" height="620" fill="#FFF7F2"/>
+  <path d="M0 438C113 366 223 347 330 381C436 414 508 520 636 505C732 494 806 418 900 400V620H0V438Z" fill="#D8EEE7"/>
+  <circle cx="760" cy="112" r="132" fill="#F3D5DC"/>
+  <circle cx="124" cy="112" r="86" fill="#FFE0D7"/>
+  <rect x="130" y="292" width="640" height="42" rx="8" fill="#9F3658"/>
+  <rect x="163" y="334" width="574" height="168" rx="8" fill="#E9C6CB"/>
+  <rect x="193" y="254" width="84" height="130" rx="18" fill="#5A2947"/>
+  <rect x="207" y="218" width="56" height="52" rx="12" fill="#D75F82"/>
+  <rect x="216" y="238" width="38" height="78" rx="10" fill="#F8EDF0"/>
+  <rect x="308" y="228" width="74" height="156" rx="18" fill="#4F8378"/>
+  <rect x="324" y="190" width="42" height="52" rx="12" fill="#D8EEE7"/>
+  <rect x="333" y="249" width="24" height="86" rx="12" fill="#FFF7F2"/>
+  <rect x="414" y="250" width="70" height="134" rx="18" fill="#BD8F3F"/>
+  <rect x="429" y="214" width="40" height="52" rx="12" fill="#FFE0D7"/>
+  <rect x="438" y="270" width="22" height="70" rx="11" fill="#FFF7F2"/>
+  <ellipse cx="606" cy="263" rx="82" ry="28" fill="#FFF"/>
+  <path d="M586 262C556 235 528 214 507 201C531 197 568 205 601 245C613 220 639 192 665 181C655 209 635 241 610 264C641 246 674 240 701 247C672 269 623 280 586 262Z" fill="#4F8378"/>
+  <circle cx="571" cy="188" r="18" fill="#D75F82"/>
+  <circle cx="618" cy="174" r="20" fill="#E98773"/>
+  <circle cx="653" cy="206" r="17" fill="#D75F82"/>
+  <path d="M173 466C233 431 306 421 371 438C429 453 470 488 533 484C591 481 639 445 694 438C742 433 787 449 827 477" stroke="#FFF" stroke-width="18" stroke-linecap="round"/>
+  <path d="M173 466C233 431 306 421 371 438C429 453 470 488 533 484C591 481 639 445 694 438C742 433 787 449 827 477" stroke="#F8EDF0" stroke-width="8" stroke-linecap="round"/>
+</svg>
